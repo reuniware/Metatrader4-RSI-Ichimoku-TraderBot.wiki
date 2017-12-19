@@ -6,7 +6,7 @@ I'm very happy of that and I hope that you will bring these projects further mor
 
 If you are involved in any kind of finance industry institution, or if you just want to dig into these projects then feel free to contact me in order to get some clues about how to improve them.
 
-There are some really important improvements on which I cannot work anymore due to lack of time to dedicated to these. These improvement would make the Trading Bots a lot more efficient, mainly the ones based on Ichimoku Kinko Hyo algorithms.
+There are some really important improvements on which I cannot work anymore due to lack of time to dedicate to these. These improvement would make the Trading Bots a lot more efficient, mainly the ones based on Ichimoku Kinko Hyo algorithms.
 
 Note that I'll soon improve the "mq4 zmq" project with important and high value stuff. This is actually used by Darwinex support if someone asks them how to implement a ZeroMQ basic working configuration with Metatrader 4 in order to make this solution communicate with external systems.
 
