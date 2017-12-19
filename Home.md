@@ -4,7 +4,7 @@ I'm posting this first page of my GitHub wiki because these last days I noticed 
 
 I'm very happy of that and I hope that you will bring these projects further more :) Or at lease that you will use them successfully for your investments.
 
-If you are involved in any kind of finance industry instition, or if you just want to dig into these projects then feel free to contact me in order to get some clues about how to improve them.
+If you are involved in any kind of finance industry institution, or if you just want to dig into these projects then feel free to contact me in order to get some clues about how to improve them.
 
 There are some really important improvements on which I cannot work anymore due to lack of time to dedicated to these. These improvement would make the Trading Bots a lot more efficient, mainly the ones based on Ichimoku Kinko Hyo algorithms.
 
