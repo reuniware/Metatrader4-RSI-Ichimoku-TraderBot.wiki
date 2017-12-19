@@ -16,3 +16,8 @@ Feel free to check my websites :
 https://investdata.000webhostapp.com/alerts
 https://ichimoku-expert.blogspot.com
 https://finance-conseil.blogspot.com
+
+For contacting me feel free to send an SMS to the following GSM phone number : 
++33 753 601 711
+
+Only SMS please, with your personal phone number then I can call you back when I'm available.
